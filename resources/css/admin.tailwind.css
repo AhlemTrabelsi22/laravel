@@ -1,0 +1,2 @@
+/* Utilities only so we don't fight the template's CSS */
+@tailwind utilities;
